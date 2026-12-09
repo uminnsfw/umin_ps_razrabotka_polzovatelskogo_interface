@@ -1,0 +1,146 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книга фанфиков - Подобие</title>
+    <link rel="stylesheet" href="{% static 'main/style.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-left">
+            <img src="{% static 'main/images/logo.png' %}" alt="Логотип" class="logo-icon">
+            <a href="#" class="nav-link active">Писать</a>
+            <a href="#" class="nav-link">Рекомендации</a>
+            <a href="#" class="nav-link">Фанфики</a>
+            <a href="#" class="nav-link">Авторы</a>
+            <a href="#" class="nav-link">ТОП</a>
+            <a href="#" class="nav-link">Заявки</a>
+            <a href="#" class="nav-link">Помощники</a>
+            <a href="#" class="nav-link">Конкурсы</a>
+            <a href="#" class="nav-link">Бейджи</a>
+        </div>
+        <div class="header-right">
+            <span class="icon">🔍</span>
+            <span class="icon">✉️ <span class="badge">42</span></span>
+            <span class="icon">🔔 <span class="badge">15</span></span>
+            <div class="user-avatar"></div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <h1 class="page-title">Книга фанфиков</h1>
+
+        <section class="book-grid">
+            <div class="promo-card">
+                <div class="promo-top">
+                    <span>🎁 Здесь может быть ваша работа!</span>
+                    <span>📚 Обложка бесплатно!</span>
+                </div>
+                <div class="promo-center">
+                    <div class="plus-circle">+</div>
+                    <h3>Добавить в Промо</h3>
+                </div>
+                <div class="promo-bottom">
+                    <span>📄 Роулинг Джоан «Гарри...</span>
+                    <strong>Напрочь все недог...</strong>
+                </div>
+            </div>
+
+            <div class="book-card">
+                <span class="card-icon">👥</span>
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400&h=600&fit=crop" alt="Обложка">
+                <div class="card-info">
+                    <span class="author">📄 Stray kids</span>
+                    <span class="title">Not good enough</span>
+                </div>
+            </div>
+
+            <div class="book-card">
+                <span class="card-icon">🌿</span>
+                <img src="https://images.unsplash.com/photo-1535905557558-afc4877a26fc?w=400&h=600&fit=crop" alt="Обложка">
+                <div class="card-info">
+                    <span class="author">📄 Роулинг Джоан «Гарри...</span>
+                    <span class="title">Последнее дело а...</span>
+                </div>
+            </div>
+
+            <div class="book-card">
+                <span class="card-icon">🖌️</span>
+                <img src="https://images.unsplash.com/photo-1543886367-1c4d95742320?w=400&h=600&fit=crop" alt="Обложка">
+                <div class="card-info">
+                    <span class="author">📄 Shingeki no Kyojin</span>
+                    <span class="title">Рождественский з...</span>
+                </div>
+            </div>
+
+            <div class="book-card">
+                <span class="card-icon">🌿</span>
+                <img src="https://images.unsplash.com/photo-1519074069444-1ba4fff66d16?w=400&h=600&fit=crop" alt="Обложка">
+                <div class="card-info">
+                    <span class="author">📄 Naruto</span>
+                    <span class="title">Связанные</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="hot-requests">
+            <h2 class="section-title">Горячие заявки</h2>
+
+            <div class="request-card">
+                <h3>Два доктора в пансионате и испуганный воспитанник.</h3>
+                <div class="request-tags">
+                    <span class="tag orange">📌 Горячая заявка</span>
+                    <span class="tag">❤ 9</span>
+                    <span class="tag">⭐ 7</span>
+                    <span class="tag">✉ Напиши первым!</span>
+                </div>
+                <div class="request-meta">
+                    <p><strong>Автор:</strong> Zam_Kira</p>
+                    <p><strong>Фэндомы:</strong> Ориджиналы</p>
+                    <p><strong>Направленности:</strong> Гет, Слэш</p>
+                    <p><strong>Рейтинг:</strong> NC-17</p>
+                </div>
+                <p class="request-description">
+                    Дано:<br>
+                    1. Есть Другой мир, где очень мало девушек или омег...
+                </p>
+            </div>
+
+            <div class="request-card">
+                <h3>Антиаристократическое AU, или Мир волшебников...</h3>
+                <div class="request-tags">
+                    <span class="tag orange">📌 Горячая заявка</span>
+                    <span class="tag">❤ 28</span>
+                    <span class="tag">⭐ 20</span>
+                </div>
+                <div class="request-meta">
+                    <p><strong>Автор:</strong> МОРДОРИНКИ</p>
+                    <p><strong>Фэндомы:</strong> Роулинг Джоан «Гарри Поттер»</p>
+                </div>
+                <p class="request-description">
+                    Истории, где чистокровные аристократы унижают магглорожденных...
+                </p>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-col">
+            <h4>Категории</h4>
+            <p>Аниме и манга • Книги • Мультфильмы</p>
+            <p>Фильмы и сериалы • Другое • Известные люди</p>
+            <p>Ориджиналы • Комиксы • Мюзиклы</p>
+        </div>
+        <div class="footer-col">
+            <h4>Направленности</h4>
+            <p>Джен • Гет • Слэш • Фемслэш</p>
+            <p>Другие виды отношений • Смешанная</p>
+        </div>
+    </footer>
+
+</body>
+</html>
